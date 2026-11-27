@@ -1,1 +1,10 @@
-
+{
+  "name": "ATZ ELECTRONICS \u2014 LED & Smart TV Service",
+  "short_name": "ATZ TV Service",
+  "description": "LED and Smart TV repair workshop management for ATZ ELECTRONICS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f3",
+  "theme_color": "#202a32",
+  "icons": []
+}
